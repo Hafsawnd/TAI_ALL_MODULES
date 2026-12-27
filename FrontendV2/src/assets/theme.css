@@ -1,0 +1,208 @@
+/* ===== TA Financial AI · Futuristic Design System ===== */
+
+:root {
+  /* Brand */
+  --ta-teal-900: #0a1929;
+  --ta-teal-800: #0d47a1;
+  --ta-teal-700: #1565c0;
+  --ta-teal-600: #1e88e5;
+  --ta-teal-500: #2196f3;
+  --ta-teal-400: #42a5f5;
+  --ta-teal-300: #64b5f6;
+  --ta-teal-200: #90caf9;
+  --ta-teal-100: #e3f2fd;
+
+  --ta-navy-900: #050d1c;
+  --ta-navy-800: #0a1a33;
+  --ta-navy-700: #15295e;
+  --ta-cyan: #00b0ff;
+  --ta-violet: #7c4dff;
+
+  /* Neutral */
+  --ta-ink-900: #0f1a1f;
+  --ta-ink-700: #2c3e3d;
+  --ta-ink-500: #607d8b;
+  --ta-ink-300: #b0bec5;
+  --ta-ink-100: #eceff1;
+  --ta-white: #ffffff;
+
+  /* Semantic */
+  --ta-bg: #f3f8ff;
+  --ta-bg-soft: #e3eeff;
+  --ta-surface: rgba(255, 255, 255, 0.85);
+  --ta-surface-strong: rgba(255, 255, 255, 0.95);
+  --ta-border: rgba(66, 165, 245, 0.25);
+  --ta-border-strong: rgba(21, 101, 192, 0.35);
+
+  --ta-danger: #c62828;
+  --ta-danger-soft: rgba(244, 67, 54, 0.08);
+  --ta-warning: #ef6c00;
+  --ta-success: #2e7d32;
+
+  /* Gradients */
+  --ta-grad-primary: linear-gradient(135deg, #1565c0 0%, #2196f3 100%);
+  --ta-grad-accent: linear-gradient(135deg, #1e88e5 0%, #42a5f5 50%, #64b5f6 100%);
+  --ta-grad-aurora:
+    radial-gradient(circle at 15% 0%, rgba(66, 165, 245, 0.28), transparent 45%),
+    radial-gradient(circle at 85% 100%, rgba(21, 101, 192, 0.28), transparent 50%),
+    radial-gradient(circle at 50% 50%, rgba(124, 77, 255, 0.06), transparent 60%),
+    linear-gradient(180deg, #f3f8ff 0%, #e3eeff 100%);
+  --ta-grad-dark-aurora:
+    radial-gradient(circle at 15% 0%, rgba(33, 150, 243, 0.35), transparent 45%),
+    radial-gradient(circle at 85% 100%, rgba(30, 136, 229, 0.4), transparent 50%),
+    radial-gradient(circle at 50% 50%, rgba(124, 77, 255, 0.1), transparent 60%),
+    linear-gradient(180deg, #050d1c 0%, #0a1a33 100%);
+
+  /* Shadows / glows */
+  --ta-shadow-sm: 0 2px 8px rgba(10, 25, 41, 0.06);
+  --ta-shadow-md: 0 8px 24px rgba(21, 101, 192, 0.1);
+  --ta-shadow-lg: 0 16px 48px rgba(10, 25, 41, 0.18);
+  --ta-glow-teal: 0 0 24px rgba(66, 165, 245, 0.35);
+  --ta-glow-strong: 0 0 40px rgba(0, 176, 255, 0.35);
+
+  /* Radii */
+  --ta-r-xs: 6px;
+  --ta-r-sm: 10px;
+  --ta-r-md: 14px;
+  --ta-r-lg: 20px;
+  --ta-r-xl: 28px;
+  --ta-r-pill: 999px;
+
+  /* Spacing */
+  --ta-s-1: 4px;
+  --ta-s-2: 8px;
+  --ta-s-3: 12px;
+  --ta-s-4: 16px;
+  --ta-s-5: 24px;
+  --ta-s-6: 32px;
+  --ta-s-7: 48px;
+
+  /* Type */
+  --ta-font: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+  /* Topbar height (used for layout offsets) */
+  --ta-topbar-h: 64px;
+}
+
+/* Base */
+html, body, #app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: var(--ta-font);
+  color: var(--ta-ink-900);
+  background: var(--ta-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--ta-teal-400) transparent;
+}
+*::-webkit-scrollbar { width: 8px; height: 8px; }
+*::-webkit-scrollbar-track { background: transparent; }
+*::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--ta-teal-400), var(--ta-teal-700));
+  border-radius: 999px;
+}
+
+/* Animated aurora background utility */
+.ta-aurora-bg {
+  position: relative;
+  background: var(--ta-grad-aurora);
+  overflow: hidden;
+}
+.ta-aurora-bg::before {
+  content: '';
+  position: absolute;
+  inset: -50%;
+  background:
+    radial-gradient(circle at 30% 40%, rgba(66, 165, 245, 0.1), transparent 30%),
+    radial-gradient(circle at 70% 60%, rgba(21, 101, 192, 0.08), transparent 30%);
+  animation: ta-drift 28s ease-in-out infinite;
+  pointer-events: none;
+  z-index: 0;
+}
+@keyframes ta-drift {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  50% { transform: translate(2%, -2%) rotate(3deg); }
+}
+
+/* Glass surface utility */
+.ta-glass {
+  background: var(--ta-surface);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid var(--ta-border);
+  border-radius: var(--ta-r-lg);
+  box-shadow: var(--ta-shadow-md);
+}
+
+/* Gradient text utility */
+.ta-grad-text {
+  background: linear-gradient(90deg, var(--ta-teal-700), var(--ta-teal-400), var(--ta-cyan));
+  background-size: 100% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Button utility */
+.ta-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: var(--ta-r-pill);
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #fff;
+  background: var(--ta-grad-primary);
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(21, 101, 192, 0.3);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.ta-btn-primary:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(21, 101, 192, 0.42), var(--ta-glow-teal);
+}
+.ta-btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.ta-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: var(--ta-r-pill);
+  background: transparent;
+  color: var(--ta-teal-700);
+  border: 1px solid var(--ta-border);
+  font-weight: 500;
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.ta-btn-ghost:hover {
+  background: rgba(66, 165, 245, 0.1);
+  border-color: var(--ta-border-strong);
+}
+
+/* Layout helpers */
+.ta-app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.ta-app-shell .ta-view {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+}

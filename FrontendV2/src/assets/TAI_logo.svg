@@ -1,0 +1,305 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 256" width="980" height="256">
+  <!-- ================================================================ -->
+  <!--  T A I  as port machinery: STS, RTG, container stack             -->
+  <!--  Wide header aspect ratio. Shared baseline = quay deck.          -->
+  <!-- ================================================================ -->
+
+  <!-- ===== FAINT BACKGROUND: water hint below quay line ===== -->
+  <g opacity="0.5">
+    <path d="M 60 248 Q 130 242 200 248 T 340 248 T 480 248 T 620 248 T 760 248 T 950 248"
+          fill="none" stroke="#568fd8" stroke-width="1.5"/>
+    <path d="M 60 260 Q 130 254 200 260 T 340 260 T 480 260 T 620 260 T 760 260 T 950 260"
+          fill="none" stroke="#568fd8" stroke-width="1" opacity="0.6"/>
+  </g>
+
+  <!-- ===== SHARED BASELINE: the quay deck ===== -->
+  <rect x="50" y="228" width="910" height="8" fill="#001a3d"/>
+  <!-- subtle highlight on deck top edge -->
+  <rect x="50" y="228" width="910" height="1.5" fill="#568fd8" opacity="0.5"/>
+
+  <!-- ================================================================ -->
+  <!-- THE LETTER T = STS (SHIP-TO-SHORE) CRANE                         -->
+  <!-- The horizontal bar of the T = boom extending out over water      -->
+  <!-- The vertical stem = the crane's leg/tower                        -->
+  <!-- A trolley with container hangs from the boom                     -->
+  <!-- ================================================================ -->
+
+  <!-- T horizontal bar = STS boom -->
+  <rect x="80" y="64" width="200" height="32" rx="2" fill="#002f6c"/>
+  <!-- Boom truss detail (X-bracing inside the bar) -->
+  <g stroke="#001a3d" stroke-width="1.5" opacity="0.55">
+    <line x1="95"  y1="64" x2="125" y2="96"/>
+    <line x1="125" y1="64" x2="95"  y2="96"/>
+    <line x1="135" y1="64" x2="165" y2="96"/>
+    <line x1="165" y1="64" x2="135" y2="96"/>
+    <line x1="175" y1="64" x2="205" y2="96"/>
+    <line x1="205" y1="64" x2="175" y2="96"/>
+    <line x1="215" y1="64" x2="245" y2="96"/>
+    <line x1="245" y1="64" x2="215" y2="96"/>
+    <line x1="255" y1="64" x2="275" y2="96"/>
+  </g>
+
+  <!-- Apex machinery house (sits where boom meets stem) -->
+  <rect x="180" y="48" width="60" height="20" rx="2" fill="#001a3d"/>
+  <rect x="186" y="54" width="20" height="8" fill="#568fd8" opacity="0.7"/>
+  <rect x="212" y="54" width="22" height="8" fill="#568fd8" opacity="0.5"/>
+  <!-- antenna on top -->
+  <line x1="210" y1="48" x2="210" y2="36" stroke="#001a3d" stroke-width="1.5"/>
+  <circle cx="210" cy="34" r="2" fill="#568fd8"/>
+
+  <!-- T stem = STS leg/tower -->
+  <rect x="195" y="96" width="32" height="132" rx="2" fill="#002f6c"/>
+  <!-- Lattice detail inside the tower -->
+  <g stroke="#001a3d" stroke-width="1.5" opacity="0.55">
+    <line x1="195" y1="120" x2="227" y2="148"/>
+    <line x1="195" y1="148" x2="227" y2="120"/>
+    <line x1="195" y1="156" x2="227" y2="184"/>
+    <line x1="195" y1="184" x2="227" y2="156"/>
+    <line x1="195" y1="192" x2="227" y2="220"/>
+    <line x1="195" y1="220" x2="227" y2="192"/>
+  </g>
+
+  <!-- TROLLEY on the boom (positioned out over the water, to the left) -->
+  <rect x="115" y="96" width="18" height="10" rx="1" fill="#001a3d"/>
+  <!-- Lifting cable -->
+  <line x1="124" y1="106" x2="124" y2="172" stroke="#001a3d" stroke-width="1.5"/>
+  <!-- Headblock + spreader bar -->
+  <rect x="118" y="170" width="12" height="6" fill="#001a3d"/>
+  <rect x="100" y="176" width="48" height="6" rx="1" fill="#001a3d"/>
+
+  <!-- Container being lifted by the spreader (light blue = matching brand color) -->
+  <rect x="100" y="182" width="48" height="26" fill="#568fd8"/>
+  <!-- corrugation lines -->
+  <g stroke="#ffffff" stroke-width="0.6" opacity="0.45">
+    <line x1="106" y1="186" x2="106" y2="204"/>
+    <line x1="112" y1="186" x2="112" y2="204"/>
+    <line x1="118" y1="186" x2="118" y2="204"/>
+    <line x1="124" y1="186" x2="124" y2="204"/>
+    <line x1="130" y1="186" x2="130" y2="204"/>
+    <line x1="136" y1="186" x2="136" y2="204"/>
+    <line x1="142" y1="186" x2="142" y2="204"/>
+  </g>
+  <!-- container corner castings -->
+  <g fill="#001a3d">
+    <rect x="99"  y="181" width="4" height="4"/>
+    <rect x="145" y="181" width="4" height="4"/>
+    <rect x="99"  y="205" width="4" height="4"/>
+    <rect x="145" y="205" width="4" height="4"/>
+  </g>
+
+  <!-- Sill beam + rail wheels at the base (STS runs on rails) -->
+  <rect x="180" y="228" width="62" height="0" fill="none"/>
+  <g fill="#001a3d">
+    <rect x="183" y="220" width="14" height="10" rx="1"/>
+    <rect x="201" y="220" width="14" height="10" rx="1"/>
+    <rect x="219" y="220" width="14" height="10" rx="1"/>
+  </g>
+
+  <!-- ================================================================ -->
+  <!-- THE LETTER A = RTG (RUBBER-TYRED GANTRY) CRANE                   -->
+  <!-- The two diagonal legs of the A = portal gantry legs              -->
+  <!-- The crossbar = trolley/operator beam                             -->
+  <!-- Feet of the A = rubber tires on the ground                       -->
+  <!-- Inner triangle = container stacking yard underneath              -->
+  <!-- ================================================================ -->
+
+  <defs>
+    <!-- Letter A as proper hollow path: outer outline + inner triangle (evenodd) -->
+    <path id="rtgA" fill-rule="evenodd"
+          d="M 368,64 L 380,64 L 494,228 L 460,228 L 440,168 L 408,168 L 388,228 L 346,228 Z
+             M 374,100 L 376,156 L 414,156 Z"/>
+    <!-- Clip to draw right half in different color -->
+    <clipPath id="rtgARight">
+      <rect x="374" y="60" width="125" height="172"/>
+    </clipPath>
+  </defs>
+
+  <!-- Draw whole A in dark navy, then overlay right half in light blue -->
+  <use href="#rtgA" fill="#002f6c"/>
+  <g clip-path="url(#rtgARight)">
+    <use href="#rtgA" fill="#568fd8"/>
+  </g>
+
+  <!-- Truss/lattice X-bracing on the A's legs -->
+  <!-- (Removed: free-floating X marks don't follow the diagonal leg geometry
+       and add noise at small sizes. The clean leg silhouette reads better.) -->
+
+  <!-- CROSSBAR of the A = trolley/operator beam, color-split -->
+  <rect x="376" y="156" width="38" height="12" fill="#002f6c"/>
+  <rect x="414" y="156" width="40" height="12" fill="#568fd8"/>
+  <!-- Crossbar truss accents -->
+  <g stroke="#001a3d" stroke-width="1" opacity="0.6">
+    <line x1="380" y1="156" x2="390" y2="168"/>
+    <line x1="390" y1="156" x2="380" y2="168"/>
+    <line x1="400" y1="156" x2="410" y2="168"/>
+    <line x1="410" y1="156" x2="400" y2="168"/>
+    <line x1="420" y1="156" x2="430" y2="168"/>
+    <line x1="430" y1="156" x2="420" y2="168"/>
+    <line x1="440" y1="156" x2="450" y2="168"/>
+    <line x1="450" y1="156" x2="440" y2="168"/>
+  </g>
+
+  <!-- Operator cabin on the crossbar -->
+  <rect x="408" y="168" width="20" height="12" rx="1" fill="#001a3d"/>
+  <rect x="412" y="171" width="12" height="5" fill="#568fd8" opacity="0.7"/>
+
+  <!-- Trolley hanging from crossbar (spreader + container in motion) -->
+  <line x1="418" y1="180" x2="418" y2="196" stroke="#001a3d" stroke-width="1.5"/>
+  <rect x="402" y="196" width="32" height="4" rx="1" fill="#001a3d"/>
+
+  <!-- CONTAINER STACKING YARD under the A (visible through the hollow interior + base) -->
+  <g>
+    <!-- bottom row, sitting on baseline -->
+    <rect x="394" y="214" width="22" height="14" fill="#568fd8"/>
+    <rect x="416" y="214" width="22" height="14" fill="#002f6c"/>
+    <!-- top row, just below the crossbar -->
+    <rect x="405" y="200" width="22" height="14" fill="#002f6c"/>
+    <!-- corrugation hints -->
+    <g stroke="#ffffff" stroke-width="0.5" opacity="0.4">
+      <line x1="398" y1="216" x2="398" y2="226"/>
+      <line x1="402" y1="216" x2="402" y2="226"/>
+      <line x1="406" y1="216" x2="406" y2="226"/>
+      <line x1="410" y1="216" x2="410" y2="226"/>
+      <line x1="420" y1="216" x2="420" y2="226"/>
+      <line x1="424" y1="216" x2="424" y2="226"/>
+      <line x1="428" y1="216" x2="428" y2="226"/>
+      <line x1="432" y1="216" x2="432" y2="226"/>
+    </g>
+  </g>
+
+  <!-- RUBBER TIRES at the feet of the A (RTG signature) -->
+  <g>
+    <!-- left foot tires (under x=346-388) -->
+    <circle cx="354" cy="240" r="10" fill="#001a3d"/>
+    <circle cx="354" cy="240" r="4"  fill="#568fd8"/>
+    <circle cx="374" cy="240" r="10" fill="#001a3d"/>
+    <circle cx="374" cy="240" r="4"  fill="#568fd8"/>
+    <!-- right foot tires (under x=460-494) -->
+    <circle cx="468" cy="240" r="10" fill="#001a3d"/>
+    <circle cx="468" cy="240" r="4"  fill="#568fd8"/>
+    <circle cx="488" cy="240" r="10" fill="#001a3d"/>
+    <circle cx="488" cy="240" r="4"  fill="#568fd8"/>
+  </g>
+
+  <!-- ================================================================ -->
+  <!-- THE LETTER I = STACKED CONTAINER TOWER                           -->
+  <!-- Vertical column of containers stacked high in the yard           -->
+  <!-- ================================================================ -->
+
+  <!-- I as a stack of individual containers (instead of one solid rect) -->
+  <g>
+    <!-- stack 6 containers vertically, alternating subtle shades -->
+    <rect x="540" y="64"  width="44" height="26" fill="#568fd8"/>
+    <rect x="540" y="92"  width="44" height="26" fill="#4080cc"/>
+    <rect x="540" y="120" width="44" height="26" fill="#568fd8"/>
+    <rect x="540" y="148" width="44" height="26" fill="#4080cc"/>
+    <rect x="540" y="176" width="44" height="26" fill="#568fd8"/>
+    <rect x="540" y="204" width="44" height="24" fill="#4080cc"/>
+
+    <!-- corrugation lines on each container -->
+    <g stroke="#ffffff" stroke-width="0.6" opacity="0.4">
+      <!-- container 1 -->
+      <line x1="546" y1="68"  x2="546" y2="86"/>
+      <line x1="552" y1="68"  x2="552" y2="86"/>
+      <line x1="558" y1="68"  x2="558" y2="86"/>
+      <line x1="564" y1="68"  x2="564" y2="86"/>
+      <line x1="570" y1="68"  x2="570" y2="86"/>
+      <line x1="576" y1="68"  x2="576" y2="86"/>
+      <!-- container 2 -->
+      <line x1="546" y1="96"  x2="546" y2="114"/>
+      <line x1="552" y1="96"  x2="552" y2="114"/>
+      <line x1="558" y1="96"  x2="558" y2="114"/>
+      <line x1="564" y1="96"  x2="564" y2="114"/>
+      <line x1="570" y1="96"  x2="570" y2="114"/>
+      <line x1="576" y1="96"  x2="576" y2="114"/>
+      <!-- container 3 -->
+      <line x1="546" y1="124" x2="546" y2="142"/>
+      <line x1="552" y1="124" x2="552" y2="142"/>
+      <line x1="558" y1="124" x2="558" y2="142"/>
+      <line x1="564" y1="124" x2="564" y2="142"/>
+      <line x1="570" y1="124" x2="570" y2="142"/>
+      <line x1="576" y1="124" x2="576" y2="142"/>
+      <!-- container 4 -->
+      <line x1="546" y1="152" x2="546" y2="170"/>
+      <line x1="552" y1="152" x2="552" y2="170"/>
+      <line x1="558" y1="152" x2="558" y2="170"/>
+      <line x1="564" y1="152" x2="564" y2="170"/>
+      <line x1="570" y1="152" x2="570" y2="170"/>
+      <line x1="576" y1="152" x2="576" y2="170"/>
+      <!-- container 5 -->
+      <line x1="546" y1="180" x2="546" y2="198"/>
+      <line x1="552" y1="180" x2="552" y2="198"/>
+      <line x1="558" y1="180" x2="558" y2="198"/>
+      <line x1="564" y1="180" x2="564" y2="198"/>
+      <line x1="570" y1="180" x2="570" y2="198"/>
+      <line x1="576" y1="180" x2="576" y2="198"/>
+      <!-- container 6 -->
+      <line x1="546" y1="208" x2="546" y2="226"/>
+      <line x1="552" y1="208" x2="552" y2="226"/>
+      <line x1="558" y1="208" x2="558" y2="226"/>
+      <line x1="564" y1="208" x2="564" y2="226"/>
+      <line x1="570" y1="208" x2="570" y2="226"/>
+      <line x1="576" y1="208" x2="576" y2="226"/>
+    </g>
+
+    <!-- Corner castings (ISO container corner blocks) on each container -->
+    <g fill="#001a3d">
+      <rect x="538" y="64"  width="4" height="4"/>
+      <rect x="582" y="64"  width="4" height="4"/>
+      <rect x="538" y="86"  width="4" height="4"/>
+      <rect x="582" y="86"  width="4" height="4"/>
+      <rect x="538" y="114" width="4" height="4"/>
+      <rect x="582" y="114" width="4" height="4"/>
+      <rect x="538" y="142" width="4" height="4"/>
+      <rect x="582" y="142" width="4" height="4"/>
+      <rect x="538" y="170" width="4" height="4"/>
+      <rect x="582" y="170" width="4" height="4"/>
+      <rect x="538" y="198" width="4" height="4"/>
+      <rect x="582" y="198" width="4" height="4"/>
+      <rect x="538" y="224" width="4" height="4"/>
+      <rect x="582" y="224" width="4" height="4"/>
+    </g>
+
+    <!-- One container has a tiny "TAI" identifier (Easter egg branding) -->
+    <text x="562" y="135" text-anchor="middle"
+          font-family="Courier New, monospace" font-size="6" font-weight="700"
+          fill="#001a3d" letter-spacing="1">TAI</text>
+  </g>
+
+  <!-- ================================================================ -->
+  <!-- COMPANY NAME below the mark (compact, all caps, refined)         -->
+  <!-- ================================================================ -->
+  <text x="450" y="270" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="14" font-weight="700" fill="#002f6c"
+        letter-spacing="6">TANGER  ALLIANCE  AI</text>
+
+  <!-- ================================================================ -->
+  <!-- TANGER ALLIANCE corporate logo, native vector, planted on deck   -->
+  <!-- Same height as the TAI letters; bottom edge meets the quay       -->
+  <!-- ================================================================ -->
+  <g transform="translate(605, 64) scale(3.2762)">
+
+	<path fill="#274067" d="M3.5,0.7c0,0,1,2.3,2.2,5L8,10.7l-4,0c-2.2,0-4,0.1-4,0.1c0,0.1,0.7,1.3,1.5,2.7L3,16.1l3.8,0h3.8l0.2,0.3   c0.1,0.2,3.3,7.5,7.2,16.3s7.1,16.1,7.2,16.3l0.1,0.3l7.2,0l7.2,0l5.8-12.7c3.2-7,5.8-12.7,5.8-12.7c0.1,0,4.4,9.7,4.4,9.9   c0,0-1.8,0.1-4,0.1c-2.3,0-4,0-4,0.1c0,0.1,0.7,1.6,1.6,3.4l1.6,3.3l1.4,0c0.8,0,2.7,0,4.2,0.1l2.8,0.1l1.8,4.3l1.8,4.3l3.7,0   c2,0,3.7,0,3.7-0.1c0-0.1-3.1-7-6.9-15.5l-6.9-15.4l-5.4,0l-5.4,0L39,33.6C35.4,42.1,32.4,49,32.3,49C32.3,49,17.7,16,17.7,15.8   c0-0.1,16.6-0.1,36.8-0.1l36.8,0l-1.1-2.6l-1.1-2.6L87,10.4c-1.3,0-10.4-0.1-20.4-0.1c-10,0-25.6-0.1-34.8-0.1L15,10.2l-2.2-4.8   l-2.2-4.8l-3.6,0C5.1,0.6,3.5,0.7,3.5,0.7z"/>
+	<path fill="#2E4681" d="M61.8,18.4c0,0.1,1.7,3.8,3.6,8.2l3.6,8h3.7c3.5,0,3.7,0,3.6-0.2c0-0.1-1.7-3.8-3.7-8.2l-3.6-8h-3.6   C62.2,18.3,61.8,18.3,61.8,18.4z"/>
+	<path fill="#1380B9" d="M77.1,26.4l3.6,8.2l3.7,0c2,0,3.7,0,3.7,0s-1.6-3.7-3.6-8.2l-3.6-8.1l-3.6,0l-3.6,0L77.1,26.4z"/>
+	<path fill="#03A8CB" d="M88.4,26.4l3.6,8.2l3.7,0c2,0,3.7,0,3.7,0s-1.6-3.7-3.6-8.2l-3.6-8.1l-3.6,0l-3.6,0L88.4,26.4z"/>
+	<path fill="#274067" d="M73.7,39.1c0,0.3,0,0.4-0.4,0.4c-0.3,0-0.4,0-0.4,0.2s0.1,0.2,0.4,0.2h0.4V41c0,1.4,0.1,1.5,1.3,1.5c0.9,0,1.1-0.2,1.2-0.8   c0.1-0.4,0-0.5-0.2-0.4c-0.1,0-0.2,0.1-0.3,0.3s-0.1,0.3-0.2,0.4c-0.2,0.2-1.1,0.2-1.3,0c-0.1-0.1-0.1-0.5-0.1-1.1v-0.9h1   c0.9,0,1,0,1-0.2s-0.1-0.2-1-0.2h-1v-0.4c0-0.3,0-0.4-0.2-0.4S73.7,38.8,73.7,39.1z"/>
+	<path fill="#274067" d="M77.7,39.4c-0.3,0.1-0.7,0.4-0.7,0.6c0,0.2,0.6,0.1,0.7-0.1c0-0.1,0.3-0.2,1-0.2c1,0,1.2,0.1,1.4,0.8   C80,41,80,41,79.7,40.9c-0.2,0-0.8-0.1-1.3-0.1c-1.2,0-1.5,0.2-1.5,0.9c0,0.6,0.3,0.8,1.4,0.9c0.7,0,0.9,0,1.3-0.1   c0.3-0.1,0.4-0.2,0.5-0.1c0,0.1,0.1,0.1,0.3,0.1c0.2,0,0.2-0.1,0.2-1c0-1.1-0.2-1.7-0.5-2C79.7,39.4,78.1,39.3,77.7,39.4z    M79.8,41.5l0.3,0.2L79.8,42c-0.2,0.2-0.5,0.2-1.1,0.2c-0.9,0-1.3-0.1-1.3-0.5c0-0.4,0.3-0.5,1.2-0.5   C79.3,41.2,79.6,41.3,79.8,41.5z"/>
+	<path fill="#274067" d="M82.4,39.4c-0.2,0-0.4,0.2-0.6,0.2c-0.2,0.1-0.3,0.1-0.3,0c0-0.1-0.1-0.2-0.2-0.2c-0.2,0-0.2,0.1-0.2,1.6   c0,1.5,0,1.6,0.2,1.6s0.2-0.1,0.2-1.1c0-1,0-1.1,0.3-1.4c0.3-0.3,0.4-0.3,1.1-0.3c0.7,0,0.8,0,1,0.3c0.2,0.3,0.3,0.5,0.3,1.4   c0,1,0,1.1,0.2,1.1c0.2,0,0.2-0.1,0.2-1.3c0-1.1,0-1.3-0.3-1.6c-0.2-0.3-0.4-0.3-1-0.4C83.1,39.3,82.6,39.3,82.4,39.4z"/>
+	<path fill="#274067" d="M86.4,39.4c-0.5,0.1-0.7,0.2-0.9,0.7c-0.3,0.8-0.1,2,0.4,2.3c0.4,0.3,1.8,0.4,2.3,0.1c0.4-0.2,0.5-0.2,0.5,0   c0,0.4-0.5,0.6-1.5,0.6c-0.5,0-1-0.1-1-0.1c-0.1-0.2-0.6-0.1-0.5,0.1c0.1,0.3,0.9,0.6,1.9,0.5c1.6-0.1,1.7-0.4,1.7-2.7   c0-1.4,0-1.5-0.2-1.5c-0.1,0-0.2,0-0.2,0.1c0,0.1-0.2,0-0.5-0.1C87.8,39.3,87,39.3,86.4,39.4z M88.4,40c0.2,0.2,0.3,0.3,0.3,1   c0,1-0.2,1.2-1.4,1.2S85.9,42,85.9,41c0-0.6,0-0.8,0.3-1C86.6,39.7,88,39.7,88.4,40z"/>
+	<path fill="#274067" d="M90.9,39.4c-0.5,0.1-0.8,0.5-0.9,1.2c-0.2,1.3,0.2,1.9,1.3,2.1c1.2,0.2,2.3-0.1,2.3-0.6c0-0.2-0.3-0.2-0.6,0   c-0.1,0.1-0.5,0.2-1.1,0.2c-1,0-1.3-0.2-1.4-0.8l-0.1-0.3h1.6h1.6v-0.5C93.5,39.6,92.4,39.1,90.9,39.4z M92.8,40   c0.1,0.1,0.2,0.4,0.2,0.5c0,0.2-0.1,0.2-1.4,0.2c-1.3,0-1.3,0-1.3-0.3c0.1-0.5,0.5-0.7,1.4-0.7C92.4,39.8,92.6,39.8,92.8,40z"/>
+	<path fill="#274067" d="M95.2,39.5c-0.4,0.2-0.5,0.2-0.5,0.1c0-0.1-0.1-0.2-0.2-0.2c-0.2,0-0.2,0.1-0.2,1.6c0,1.5,0,1.6,0.2,1.6s0.2-0.1,0.2-1.2   c0-1.5,0.1-1.7,1.3-1.6c0.6,0,0.8,0.1,0.9,0.3c0.1,0.2,0.2,0.3,0.3,0.3c0.3,0,0.3,0,0.1-0.5C97.1,39.3,96,39.1,95.2,39.5z"/>
+	<path fill="#274067" d="M83.8,47.1v2.1h0.3h0.3v-2.1V45h-0.3h-0.3V47.1z"/>
+	<path fill="#274067" d="M85.4,47.1v2.1h0.3H86v-2.1V45h-0.3h-0.3V47.1z"/>
+	<path fill="#274067" d="M87,45.3c0,0.2,0.1,0.2,0.3,0.2c0.2,0,0.3-0.1,0.3-0.2S87.5,45,87.3,45C87,45,87,45.1,87,45.3z"/>
+	<path fill="#274067" d="M80.1,46.1c-0.3,0.1-0.7,0.4-0.7,0.6c0,0.2,0.6,0.1,0.7-0.1c0-0.1,0.3-0.2,1-0.2c1,0,1.2,0.1,1.4,0.8   c0.1,0.4,0.1,0.4-0.3,0.3c-0.2,0-0.8-0.1-1.3-0.1c-1.2,0-1.5,0.2-1.5,0.9c0,0.6,0.3,0.8,1.4,0.9c0.7,0,0.9,0,1.3-0.1   c0.3-0.1,0.4-0.2,0.5-0.1c0,0.1,0.1,0.1,0.3,0.1c0.2,0,0.2-0.1,0.2-1c0-1.1-0.2-1.7-0.5-2C82.2,46.1,80.6,46,80.1,46.1z M82.2,48.2   l0.3,0.2l-0.3,0.2c-0.2,0.2-0.5,0.2-1.1,0.2c-0.9,0-1.3-0.1-1.3-0.5c0-0.4,0.3-0.5,1.2-0.5C81.8,47.9,82,48,82.2,48.2z"/>
+	<path fill="#274067" d="M89.2,46.1c-0.3,0.1-0.7,0.4-0.7,0.6c0,0.2,0.6,0.1,0.7-0.1c0-0.1,0.3-0.2,1-0.2c1,0,1.2,0.1,1.4,0.8   c0.1,0.4,0.1,0.4-0.3,0.3c-0.2,0-0.8-0.1-1.3-0.1c-1.2,0-1.5,0.2-1.5,0.9c0,0.6,0.3,0.8,1.4,0.9c0.7,0,0.9,0,1.3-0.1   c0.3-0.1,0.4-0.2,0.5-0.1c0,0.1,0.1,0.1,0.3,0.1c0.2,0,0.2-0.1,0.2-1c0-1.1-0.2-1.7-0.5-2C91.3,46.1,89.7,46,89.2,46.1z M91.3,48.2   l0.3,0.2l-0.3,0.2c-0.2,0.2-0.5,0.2-1.1,0.2c-0.9,0-1.3-0.1-1.3-0.5c0-0.4,0.3-0.5,1.2-0.5C90.9,47.9,91.1,48,91.3,48.2z"/>
+	<path fill="#274067" d="M94,46.1c-0.2,0-0.4,0.2-0.6,0.2c-0.2,0.1-0.3,0.1-0.3,0c0-0.1-0.1-0.2-0.2-0.2c-0.2,0-0.2,0.1-0.2,1.6   c0,1.5,0,1.6,0.2,1.6s0.2-0.1,0.2-1.1c0-1,0-1.1,0.3-1.4c0.3-0.3,0.4-0.3,1.1-0.3c0.7,0,0.8,0,1,0.3c0.2,0.3,0.3,0.5,0.3,1.4   c0,1,0,1.1,0.2,1.1c0.2,0,0.2-0.1,0.2-1.3c0-1.1,0-1.3-0.3-1.6c-0.2-0.3-0.4-0.3-1-0.4C94.6,46,94.2,46,94,46.1z"/>
+	<path fill="#274067" d="M97.8,46.1c-0.6,0.2-0.8,0.5-0.9,1.2c-0.1,0.8,0.1,1.4,0.5,1.7c0.6,0.5,2.5,0.4,2.9,0c0.3-0.3,0.3-0.7,0-0.7   c-0.1,0-0.2,0.1-0.2,0.2c0,0.3-0.4,0.4-1.3,0.4c-1.1,0-1.4-0.2-1.4-1.2c0-1,0.2-1.2,1.5-1.2c0.8,0,0.9,0,1,0.2   c0.2,0.3,0.6,0.3,0.6,0c0-0.5-0.4-0.7-1.4-0.7C98.6,46,98,46.1,97.8,46.1z"/>
+	<path fill="#274067" d="M102.2,46.1c-0.5,0.1-0.8,0.5-0.9,1.2c-0.2,1.3,0.2,1.9,1.3,2.1c1.2,0.2,2.3-0.1,2.3-0.6c0-0.2-0.3-0.2-0.6,0   c-0.1,0.1-0.5,0.2-1.1,0.2c-1,0-1.3-0.2-1.4-0.8l-0.1-0.3h1.6h1.6v-0.5C104.8,46.3,103.7,45.7,102.2,46.1z M104.1,46.7   c0.1,0.1,0.2,0.4,0.2,0.5c0,0.2-0.1,0.2-1.4,0.2c-1.3,0-1.3,0-1.3-0.3c0.1-0.5,0.5-0.7,1.4-0.7C103.7,46.5,103.9,46.5,104.1,46.7z"/>
+	<path fill="#274067" d="M87,47.7v1.6h0.3h0.3v-1.6v-1.6h-0.3H87V47.7z"/>
+
+  </g>
+
+</svg>
